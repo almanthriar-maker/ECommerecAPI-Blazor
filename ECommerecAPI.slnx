@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../BlazorApp1/BlazorApp1.csproj" Id="4e6c9f6a-03fe-40ef-b272-d9ffcdb04eeb" />
+  <Project Path="ECommerecAPI.csproj" />
+</Solution>
